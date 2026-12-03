@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tạo bảng</title>
+    <style>
+        .Ảnh
+        {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+        }
+        table
+        {
+            width: 300px;
+            border: 1px solid purple;
+            border-collapse: collapse;
+            background-color: #FFFFFF;
+        }
+        th
+        {
+            background-color:#CC6600;
+            color:#FFFFFF;
+            text-align: center;
+            padding: auto;
+            border: 1px solid purple;
+        }
+        td{
+           padding: auto;
+           border: 1px solid purple;
+        }
+        tbody tr:nth-child(even)
+        {
+            background-color: #FFEDCA;
+        }
+        tbody tr:nth-child(odd)
+        {
+            background-color: white;
+        }
+
+    </style>
+</head>
+<body style="background-color: #FFEDCA;color:rgb(200, 69, 3);">
+    <div class="Ảnh">
+        <img src="anh dep.webp" style="width: 30%;height: auto;flex-shrink: 0;" alt="Ảnh đẹp">
+        <div>
+            <h2 align="center"">Các món ngon Hà Nội</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 50px;">STT</td>
+                        <th>Tên món ăn</td>
+                    </tr>
+                </thead>
+                <tbody style="color: black;">
+                    <tr><td>1.</td><td>Bánh cuốn Thanh Trì</td></tr>
+                    <tr><td>2.</td><td>Xôi Hà Nội</td></tr>
+                    <tr><td>3.</td><td>Chả cá Lã Vọng</td></tr>
+                    <tr><td>4.</td><td>Cháo Cóc</td></tr>
+                    <tr><td>5.</td><td>Bánh Gai Ninh Giang</td></tr>
+                    <tr><td>6.</td><td>Bún Thang Hà Nội</td></tr>
+                    <tr><td>7.</td><td>Canh Lằng</td></tr>
+                    <tr><td>8.</td><td>Vịt quay lạng Sơn</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
